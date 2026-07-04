@@ -1,0 +1,71 @@
+import { createRepository } from '../repositories/createRepository.js';
+import { AuditService } from './AuditService.js';
+import { config } from '../config/config.js';
+import predictions from '../assets/mock/prediction.json';
+
+/**
+ * PredictionService — riwayat prediksi + simulasi prediksi baru (mock).
+ * Saat backend aktif: predict() -> POST /predict (memanggil model Random Forest).
+ */
+const repo = createRepository('predictions', predictions, { searchable: ['nama', 'predicted_label'] });
+
+export const PredictionService = {
+  history(params = {}) {
+    return repo.list({ sortBy: 'id', sortDir: 'desc', ...params });
+  },
+
+  /**
+   * Simulasi prediksi lokal berbasis aturan sederhana pada fitur input.
+   * Hanya untuk demo frontend; hasil sebenarnya nanti dari model di backend.
+   */
+  async predict(input) {
+    const skor =
+      (Number(input.aspirasi_urbanisasi) || 0) * 2 +
+      (Number(input.persepsi_peluang_kota) || 0) -
+      (Number(input.kesempatan_kerja_desa) || 0);
+    const predicted = skor >= 9 ? 2 : skor >= 5 ? 1 : 0;
+
+    // Confidence semu dari jarak antar-kelas
+    const confidence = Math.min(0.99, 0.7 + Math.abs(skor - 7) * 0.03);
+    const probs = [0.05, 0.05, 0.05];
+    probs[predicted] = confidence;
+    const sisa = 1 - confidence;
+    const others = [0, 1, 2].filter((x) => x !== predicted);
+    probs[others[0]] = Number((sisa * 0.6).toFixed(3));
+    probs[others[1]] = Number((sisa * 0.4).toFixed(3));
+
+    const result = {
+      nama: input.nama || 'Anonim',
+      predicted,
+      predicted_label: config.URBANIZATION_CLASSES[predicted].label,
+      confidence: Number(confidence.toFixed(3)),
+      probabilities: {
+        'Tidak Urbanisasi': probs[0],
+        'Urbanisasi Menetap': probs[1],
+        'Urbanisasi Fleksibel': probs[2],
+      },
+      input,
+    };
+
+    await repo.create({
+      nama: result.nama,
+      usia: input.usia,
+      pendidikan: input.pendidikan,
+      pendapatan: input.pendapatan,
+      predicted,
+      predicted_label: result.predicted_label,
+      confidence: result.confidence,
+      probabilities: result.probabilities,
+      created_at: new Date().toISOString().slice(0, 16).replace('T', ' '),
+    });
+
+    AuditService.log({
+      action: 'run_prediction',
+      description: `Prediksi: ${result.nama} -> ${result.predicted_label}`,
+      icon: 'bi-magic',
+    });
+    return result;
+  },
+};
+
+export default PredictionService;

@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================================
+   UrbanRF — Theme Tokens
+   Setiap tema mengisi ulang CSS variables (RGB triplet, tanpa "rgb()").
+   Tailwind memetakan token ini via rgb(var(--x) / <alpha>) di tailwind.config.js
+   ===================================================================== */
+:root,
+[data-theme='light'] {
+  --c-brand: 79 110 247;
+  --c-brand-soft: 238 241 254;
+  --c-brand-contrast: 255 255 255;
+  --c-bg: 241 245 249;
+  --c-surface: 248 250 252;
+  --c-card: 255 255 255;
+  --c-elevate: 255 255 255;
+  --c-border: 226 232 240;
+  --c-text: 30 41 59;
+  --c-muted: 100 116 139;
+  --c-success: 34 197 94;
+  --c-warning: 245 158 11;
+  --c-danger: 239 68 68;
+  --c-info: 59 130 246;
+  --c-neon-cyan: 34 211 238;
+  --c-neon-pink: 236 72 153;
+  --app-gradient: none;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --c-brand: 109 139 255;
+  --c-brand-soft: 30 41 59;
+  --c-brand-contrast: 255 255 255;
+  --c-bg: 11 17 32;
+  --c-surface: 15 23 42;
+  --c-card: 17 28 51;
+  --c-elevate: 30 41 59;
+  --c-border: 36 50 74;
+  --c-text: 226 232 240;
+  --c-muted: 148 163 184;
+  --c-success: 45 212 145;
+  --c-warning: 245 178 60;
+  --c-danger: 248 113 113;
+  --c-info: 96 165 250;
+  --c-neon-cyan: 34 211 238;
+  --c-neon-pink: 236 72 153;
+  --app-gradient: none;
+  color-scheme: dark;
+}
+
+[data-theme='cyberpunk'] {
+  --c-brand: 34 211 238;
+  --c-brand-soft: 12 33 48;
+  --c-brand-contrast: 3 7 18;
+  --c-bg: 5 2 16;
+  --c-surface: 10 5 30;
+  --c-card: 14 8 38;
+  --c-elevate: 22 12 58;
+  --c-border: 47 28 96;
+  --c-text: 231 247 255;
+  --c-muted: 149 137 214;
+  --c-success: 57 255 20;
+  --c-warning: 255 214 10;
+  --c-danger: 255 46 99;
+  --c-info: 34 211 238;
+  --c-neon-cyan: 34 211 238;
+  --c-neon-pink: 244 63 173;
+  --app-gradient: radial-gradient(1200px 600px at 15% -10%, rgb(34 211 238 / 0.12), transparent 60%),
+    radial-gradient(1000px 500px at 110% 10%, rgb(244 63 173 / 0.12), transparent 55%);
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-content font-sans antialiased;
+    background-image: var(--app-gradient);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display;
+  }
+
+  /* Scrollbar bertema */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full;
+    background-color: rgb(var(--c-muted) / 0.4);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgb(var(--c-muted) / 0.6);
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer components {
+  /* Kartu dasar aplikasi */
+  .card {
+    @apply bg-card border border-border rounded-2xl shadow-card;
+  }
+
+  /* Glassmorphism (menonjol di tema cyberpunk) */
+  .glass {
+    background: rgb(var(--c-card) / 0.7);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    @apply border border-border rounded-2xl;
+  }
+
+  [data-theme='cyberpunk'] .glass {
+    background: rgb(var(--c-card) / 0.55);
+    box-shadow: 0 0 0 1px rgb(var(--c-neon-cyan) / 0.15), 0 8px 40px -12px rgb(var(--c-neon-pink) / 0.35);
+  }
+
+  /* Tombol */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold
+      transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand/50 disabled:opacity-50
+      disabled:cursor-not-allowed select-none;
+  }
+  .btn-brand {
+    @apply btn bg-brand text-brand-contrast hover:brightness-110 active:scale-[0.98] shadow-soft;
+  }
+  .btn-ghost {
+    @apply btn bg-transparent text-content hover:bg-elevate;
+  }
+  .btn-outline {
+    @apply btn border border-border text-content hover:bg-elevate;
+  }
+  .btn-danger {
+    @apply btn bg-danger text-white hover:brightness-110 active:scale-[0.98];
+  }
+
+  /* Field input */
+  .field {
+    @apply w-full rounded-xl border border-border bg-surface px-3.5 py-2.5 text-sm text-content
+      placeholder:text-muted/70 transition focus:outline-none focus:ring-2 focus:ring-brand/40 focus:border-brand;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-content;
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+
+  /* Link sidebar */
+  .nav-link {
+    @apply flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-muted
+      transition-all duration-200 hover:bg-elevate hover:text-content;
+  }
+  .nav-link-active {
+    @apply bg-brand text-brand-contrast shadow-soft hover:bg-brand hover:text-brand-contrast;
+  }
+  [data-theme='cyberpunk'] .nav-link-active {
+    @apply shadow-glow;
+  }
+
+  /* Efek glow untuk elemen cyberpunk */
+  .neon-text {
+    text-shadow: 0 0 8px rgb(var(--c-neon-cyan) / 0.6);
+  }
+}
+
+@layer utilities {
+  .animate-gradient {
+    background-size: 200% 200%;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Administrator",
+    "username": "admin",
+    "email": "admin@urbanrf.id",
+    "role": "admin",
+    "password": "admin123",
+    "avatar": null,
+    "active": true,
+    "created_at": "2024-01-10",
+    "last_login": "2024-06-20 09:15"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rahmawati",
+    "username": "peneliti",
+    "email": "peneliti@urbanrf.id",
+    "role": "peneliti",
+    "password": "peneliti123",
+    "avatar": null,
+    "active": true,
+    "created_at": "2024-01-10",
+    "last_login": "2024-06-20 09:15"
+  },
+  {
+    "id": 3,
+    "name": "Yuni Utami",
+    "username": "yuni.utami2",
+    "email": "user2@urbanrf.id",
+    "role": "peneliti",
+    "password": "password",
+    "avatar": null,
+    "active": true,
+    "created_at": "2024-05-27",
+    "last_login": "2024-06-15 17:11"
+  },
+  {
+    "id": 4,
+    "name": "Indah Santoso",
+    "username": "indah.santoso3",
+    "email": "user3@urbanrf.id",
+    "role": "peneliti",
+    "password": "password",
+    "avatar": null,
+    "active": false,
+    "created_at": "2024-01-24",
+    "last_login": "2024-06-14 16:08"
+  },
+  {
+    "id": 5,
+    "name": "Reza Wulandari",
+    "username": "reza.wulandari4",
+    "email": "user4@urbanrf.id",
+    "role": "peneliti",
+    "password": "password",
+    "avatar": null,
+    "active": true,
+    "created_at": "2024-05-08",
+    "last_login": "2024-06-10 8:37"
+  },
+  {
+    "id": 6,
+    "name": "Deni Firmansyah",
+    "username": "deni.firmansyah5",
+    "email": "user5@urbanrf.id",
+    "role": "peneliti",
+    "password": "password",
+    "avatar": null,
+    "active": true,
+    "created_at": "2024-04-04",
+    "last_login": "2024-06-17 14:22"
+  },
+  {
+    "id": 7,
+    "name": "Sinta Susanto",
+    "username": "sinta.susanto6",
+    "email": "user6@urbanrf.id",
+    "role": "peneliti",
+    "password": "password",
+    "avatar": null,
+    "active": false,
+    "created_at": "2024-05-18",
+    "last_login": "2024-06-13 9:48"
+  },
+  {
+    "id": 8,
+    "name": "Yuni Nugroho",
+    "username": "yuni.nugroho7",
+    "email": "user7@urbanrf.id",
+    "role": "peneliti",
+    "password": "password",
+    "avatar": null,
+    "active": true,
+    "created_at": "2024-05-21",
+    "last_login": "2024-06-10 12:43"
+  },
+  {
+    "id": 9,
+    "name": "Fajar Setiawan",
+    "username": "fajar.setiawan8",
+    "email": "user8@urbanrf.id",
+    "role": "admin",
+    "password": "password",
+    "avatar": null,
+    "active": true,
+    "created_at": "2024-01-28",
+    "last_login": "2024-06-12 13:47"
+  },
+  {
+    "id": 10,
+    "name": "Sinta Utami",
+    "username": "sinta.utami9",
+    "email": "user9@urbanrf.id",
+    "role": "peneliti",
+    "password": "password",
+    "avatar": null,
+    "active": false,
+    "created_at": "2024-03-21",
+    "last_login": "2024-06-12 14:50"
+  }
+]

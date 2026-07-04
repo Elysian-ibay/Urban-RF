@@ -1,0 +1,47 @@
+[
+  {
+    "feature": "Aspirasi Urbanisasi",
+    "key": "aspirasi_urbanisasi",
+    "importance": 0.261
+  },
+  {
+    "feature": "Pendapatan Keluarga",
+    "key": "pendapatan",
+    "importance": 0.214
+  },
+  {
+    "feature": "Kesempatan Kerja di Desa",
+    "key": "kesempatan_kerja_desa",
+    "importance": 0.176
+  },
+  {
+    "feature": "Persepsi Peluang Kota",
+    "key": "persepsi_peluang_kota",
+    "importance": 0.118
+  },
+  {
+    "feature": "Mobilitas Sosial",
+    "key": "mobilitas_sosial",
+    "importance": 0.091
+  },
+  {
+    "feature": "Pendidikan",
+    "key": "pendidikan",
+    "importance": 0.062
+  },
+  {
+    "feature": "Jaringan Sosial",
+    "key": "jaringan_sosial",
+    "importance": 0.046
+  },
+  {
+    "feature": "Dukungan Lingkungan",
+    "key": "dukungan_lingkungan",
+    "importance": 0.027
+  },
+  {
+    "feature": "Kepemilikan Aset",
+    "key": "kepemilikan_aset",
+    "importance": 0.023
+  }
+]

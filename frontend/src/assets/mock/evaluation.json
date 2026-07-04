@@ -1,0 +1,111 @@
+{
+  "accuracy": 0.9444,
+  "precision": 0.9372,
+  "recall": 0.9318,
+  "f1_score": 0.9344,
+  "roc_auc": 0.972,
+  "confusion_matrix": {
+    "labels": [
+      "Tidak Urbanisasi (0)",
+      "Urbanisasi Menetap (1)",
+      "Urbanisasi Fleksibel (2)"
+    ],
+    "matrix": [
+      [
+        12,
+        1,
+        0
+      ],
+      [
+        0,
+        14,
+        1
+      ],
+      [
+        1,
+        0,
+        7
+      ]
+    ]
+  },
+  "classification_report": [
+    {
+      "label": "Tidak Urbanisasi (0)",
+      "precision": 0.923,
+      "recall": 0.923,
+      "f1": 0.923,
+      "support": 13
+    },
+    {
+      "label": "Urbanisasi Menetap (1)",
+      "precision": 0.933,
+      "recall": 0.933,
+      "f1": 0.933,
+      "support": 15
+    },
+    {
+      "label": "Urbanisasi Fleksibel (2)",
+      "precision": 1,
+      "recall": 0.875,
+      "f1": 0.933,
+      "support": 8
+    }
+  ],
+  "roc_curve": [
+    {
+      "fpr": 0,
+      "tpr": 0.1
+    },
+    {
+      "fpr": 0.1,
+      "tpr": 0.319
+    },
+    {
+      "fpr": 0.2,
+      "tpr": 0.436
+    },
+    {
+      "fpr": 0.3,
+      "tpr": 0.536
+    },
+    {
+      "fpr": 0.4,
+      "tpr": 0.628
+    },
+    {
+      "fpr": 0.5,
+      "tpr": 0.714
+    },
+    {
+      "fpr": 0.6,
+      "tpr": 0.796
+    },
+    {
+      "fpr": 0.7,
+      "tpr": 0.875
+    },
+    {
+      "fpr": 0.8,
+      "tpr": 0.952
+    },
+    {
+      "fpr": 0.9,
+      "tpr": 1
+    },
+    {
+      "fpr": 1,
+      "tpr": 1
+    }
+  ],
+  "training_info": {
+    "algoritma": "Random Forest",
+    "n_estimators": 100,
+    "max_depth": 10,
+    "min_samples_split": 2,
+    "bootstrap": true,
+    "criterion": "gini",
+    "split_ratio": "70 : 30",
+    "training_time": "0:00:03",
+    "trained_at": "2024-06-20 14:32"
+  }
+}

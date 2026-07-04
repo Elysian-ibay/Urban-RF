@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "nama": "Yuni Wijaya",
+    "usia": 25,
+    "pendidikan": "S1",
+    "pendapatan": "> 3 jt",
+    "predicted": 2,
+    "predicted_label": "Urbanisasi Fleksibel",
+    "confidence": 0.94,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.036,
+      "Urbanisasi Menetap": 0.024,
+      "Urbanisasi Fleksibel": 0.94
+    },
+    "created_at": "2024-06-18 15:25"
+  },
+  {
+    "id": 2,
+    "nama": "Eka Nugroho",
+    "usia": 22,
+    "pendidikan": "SMA/SMK",
+    "pendapatan": "< 1 jt",
+    "predicted": 0,
+    "predicted_label": "Tidak Urbanisasi",
+    "confidence": 0.81,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.81,
+      "Urbanisasi Menetap": 0.114,
+      "Urbanisasi Fleksibel": 0.076
+    },
+    "created_at": "2024-06-10 9:08"
+  },
+  {
+    "id": 3,
+    "nama": "Nur Handayani",
+    "usia": 25,
+    "pendidikan": "S1",
+    "pendapatan": "2 - 3 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.81,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.114,
+      "Urbanisasi Menetap": 0.81,
+      "Urbanisasi Fleksibel": 0.076
+    },
+    "created_at": "2024-06-15 10:36"
+  },
+  {
+    "id": 4,
+    "nama": "Maya Wijaya",
+    "usia": 26,
+    "pendidikan": "S1",
+    "pendapatan": "2 - 3 jt",
+    "predicted": 0,
+    "predicted_label": "Tidak Urbanisasi",
+    "confidence": 0.78,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.78,
+      "Urbanisasi Menetap": 0.132,
+      "Urbanisasi Fleksibel": 0.088
+    },
+    "created_at": "2024-06-11 16:05"
+  },
+  {
+    "id": 5,
+    "nama": "Budi Utami",
+    "usia": 29,
+    "pendidikan": "D3",
+    "pendapatan": "> 3 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.94,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.036,
+      "Urbanisasi Menetap": 0.94,
+      "Urbanisasi Fleksibel": 0.024
+    },
+    "created_at": "2024-06-19 10:16"
+  },
+  {
+    "id": 6,
+    "nama": "Maya Pratama",
+    "usia": 29,
+    "pendidikan": "S1",
+    "pendapatan": "2 - 3 jt",
+    "predicted": 0,
+    "predicted_label": "Tidak Urbanisasi",
+    "confidence": 0.91,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.91,
+      "Urbanisasi Menetap": 0.054,
+      "Urbanisasi Fleksibel": 0.036
+    },
+    "created_at": "2024-06-20 11:12"
+  },
+  {
+    "id": 7,
+    "nama": "Sinta Purnama",
+    "usia": 19,
+    "pendidikan": "S1",
+    "pendapatan": "< 1 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.96,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.024,
+      "Urbanisasi Menetap": 0.96,
+      "Urbanisasi Fleksibel": 0.016
+    },
+    "created_at": "2024-06-18 9:12"
+  },
+  {
+    "id": 8,
+    "nama": "Kartika Saputra",
+    "usia": 29,
+    "pendidikan": "SMA/SMK",
+    "pendapatan": "> 3 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.95,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.03,
+      "Urbanisasi Menetap": 0.95,
+      "Urbanisasi Fleksibel": 0.02
+    },
+    "created_at": "2024-06-13 13:56"
+  },
+  {
+    "id": 9,
+    "nama": "Rizki Hidayat",
+    "usia": 23,
+    "pendidikan": "S1",
+    "pendapatan": "2 - 3 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.85,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.09,
+      "Urbanisasi Menetap": 0.85,
+      "Urbanisasi Fleksibel": 0.06
+    },
+    "created_at": "2024-06-10 13:50"
+  },
+  {
+    "id": 10,
+    "nama": "Kartika Utami",
+    "usia": 23,
+    "pendidikan": "S1",
+    "pendapatan": "< 1 jt",
+    "predicted": 0,
+    "predicted_label": "Tidak Urbanisasi",
+    "confidence": 0.96,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.96,
+      "Urbanisasi Menetap": 0.024,
+      "Urbanisasi Fleksibel": 0.016
+    },
+    "created_at": "2024-06-13 11:53"
+  },
+  {
+    "id": 11,
+    "nama": "Deni Susanto",
+    "usia": 20,
+    "pendidikan": "SMA/SMK",
+    "pendapatan": "> 3 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.81,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.114,
+      "Urbanisasi Menetap": 0.81,
+      "Urbanisasi Fleksibel": 0.076
+    },
+    "created_at": "2024-06-14 14:43"
+  },
+  {
+    "id": 12,
+    "nama": "Indah Maulana",
+    "usia": 22,
+    "pendidikan": "D3",
+    "pendapatan": "< 1 jt",
+    "predicted": 0,
+    "predicted_label": "Tidak Urbanisasi",
+    "confidence": 0.84,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.84,
+      "Urbanisasi Menetap": 0.096,
+      "Urbanisasi Fleksibel": 0.064
+    },
+    "created_at": "2024-06-14 8:32"
+  },
+  {
+    "id": 13,
+    "nama": "Reza Wijaya",
+    "usia": 25,
+    "pendidikan": "SMA/SMK",
+    "pendapatan": "> 3 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.87,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.078,
+      "Urbanisasi Menetap": 0.87,
+      "Urbanisasi Fleksibel": 0.052
+    },
+    "created_at": "2024-06-10 15:26"
+  },
+  {
+    "id": 14,
+    "nama": "Sinta Saputra",
+    "usia": 28,
+    "pendidikan": "SMA/SMK",
+    "pendapatan": "1 - 2 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.81,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.114,
+      "Urbanisasi Menetap": 0.81,
+      "Urbanisasi Fleksibel": 0.076
+    },
+    "created_at": "2024-06-20 15:53"
+  },
+  {
+    "id": 15,
+    "nama": "Andi Susanto",
+    "usia": 18,
+    "pendidikan": "S1",
+    "pendapatan": "2 - 3 jt",
+    "predicted": 2,
+    "predicted_label": "Urbanisasi Fleksibel",
+    "confidence": 0.96,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.024,
+      "Urbanisasi Menetap": 0.016,
+      "Urbanisasi Fleksibel": 0.96
+    },
+    "created_at": "2024-06-17 10:16"
+  },
+  {
+    "id": 16,
+    "nama": "Lina Saputra",
+    "usia": 22,
+    "pendidikan": "S1",
+    "pendapatan": "1 - 2 jt",
+    "predicted": 0,
+    "predicted_label": "Tidak Urbanisasi",
+    "confidence": 0.83,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.83,
+      "Urbanisasi Menetap": 0.102,
+      "Urbanisasi Fleksibel": 0.068
+    },
+    "created_at": "2024-06-13 14:10"
+  },
+  {
+    "id": 17,
+    "nama": "Deni Pratama",
+    "usia": 26,
+    "pendidikan": "D3",
+    "pendapatan": "2 - 3 jt",
+    "predicted": 0,
+    "predicted_label": "Tidak Urbanisasi",
+    "confidence": 0.98,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.98,
+      "Urbanisasi Menetap": 0.012,
+      "Urbanisasi Fleksibel": 0.008
+    },
+    "created_at": "2024-06-10 16:38"
+  },
+  {
+    "id": 18,
+    "nama": "Putri Santoso",
+    "usia": 22,
+    "pendidikan": "SMA/SMK",
+    "pendapatan": "1 - 2 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.89,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.066,
+      "Urbanisasi Menetap": 0.89,
+      "Urbanisasi Fleksibel": 0.044
+    },
+    "created_at": "2024-06-16 9:08"
+  },
+  {
+    "id": 19,
+    "nama": "Hadi Handayani",
+    "usia": 26,
+    "pendidikan": "D3",
+    "pendapatan": "2 - 3 jt",
+    "predicted": 2,
+    "predicted_label": "Urbanisasi Fleksibel",
+    "confidence": 0.85,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.09,
+      "Urbanisasi Menetap": 0.06,
+      "Urbanisasi Fleksibel": 0.85
+    },
+    "created_at": "2024-06-10 13:30"
+  },
+  {
+    "id": 20,
+    "nama": "Budi Ramadhan",
+    "usia": 24,
+    "pendidikan": "S1",
+    "pendapatan": "> 3 jt",
+    "predicted": 1,
+    "predicted_label": "Urbanisasi Menetap",
+    "confidence": 0.84,
+    "probabilities": {
+      "Tidak Urbanisasi": 0.096,
+      "Urbanisasi Menetap": 0.84,
+      "Urbanisasi Fleksibel": 0.064
+    },
+    "created_at": "2024-06-18 13:17"
+  }
+]

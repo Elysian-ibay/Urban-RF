@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "user": "Fajar Setiawan",
+    "role": "admin",
+    "action": "train_model",
+    "description": "Melatih ulang model Random Forest",
+    "icon": "bi-diagram-3",
+    "created_at": "2024-06-20 14:31"
+  },
+  {
+    "id": 2,
+    "user": "Yuni Nugroho",
+    "role": "peneliti",
+    "action": "update_respondent",
+    "description": "Memperbarui data responden",
+    "icon": "bi-pencil-square",
+    "created_at": "2024-06-20 12:10"
+  },
+  {
+    "id": 3,
+    "user": "Deni Firmansyah",
+    "role": "peneliti",
+    "action": "delete_respondent",
+    "description": "Menghapus data responden",
+    "icon": "bi-trash",
+    "created_at": "2024-06-20 09:07"
+  },
+  {
+    "id": 4,
+    "user": "Fajar Setiawan",
+    "role": "admin",
+    "action": "login",
+    "description": "Masuk ke sistem",
+    "icon": "bi-box-arrow-in-right",
+    "created_at": "2024-06-18 14:10"
+  },
+  {
+    "id": 5,
+    "user": "Administrator",
+    "role": "admin",
+    "action": "create_respondent",
+    "description": "Menambah data responden",
+    "icon": "bi-person-plus",
+    "created_at": "2024-06-18 13:39"
+  },
+  {
+    "id": 6,
+    "user": "Dr. Rahmawati",
+    "role": "peneliti",
+    "action": "run_prediction",
+    "description": "Menjalankan prediksi baru",
+    "icon": "bi-magic",
+    "created_at": "2024-06-18 12:31"
+  },
+  {
+    "id": 7,
+    "user": "Sinta Susanto",
+    "role": "peneliti",
+    "action": "change_theme",
+    "description": "Mengganti tema tampilan",
+    "icon": "bi-palette",
+    "created_at": "2024-06-17 16:27"
+  },
+  {
+    "id": 8,
+    "user": "Fajar Setiawan",
+    "role": "admin",
+    "action": "train_model",
+    "description": "Melatih ulang model Random Forest",
+    "icon": "bi-diagram-3",
+    "created_at": "2024-06-17 15:12"
+  },
+  {
+    "id": 9,
+    "user": "Yuni Utami",
+    "role": "peneliti",
+    "action": "update_respondent",
+    "description": "Memperbarui data responden",
+    "icon": "bi-pencil-square",
+    "created_at": "2024-06-17 11:25"
+  },
+  {
+    "id": 10,
+    "user": "Deni Firmansyah",
+    "role": "peneliti",
+    "action": "delete_respondent",
+    "description": "Menghapus data responden",
+    "icon": "bi-trash",
+    "created_at": "2024-06-17 10:40"
+  },
+  {
+    "id": 11,
+    "user": "Reza Wulandari",
+    "role": "peneliti",
+    "action": "export_report",
+    "description": "Mengekspor laporan PDF",
+    "icon": "bi-filetype-pdf",
+    "created_at": "2024-06-16 17:23"
+  },
+  {
+    "id": 12,
+    "user": "Indah Santoso",
+    "role": "peneliti",
+    "action": "run_prediction",
+    "description": "Menjalankan prediksi baru",
+    "icon": "bi-magic",
+    "created_at": "2024-06-16 16:06"
+  },
+  {
+    "id": 13,
+    "user": "Sinta Utami",
+    "role": "peneliti",
+    "action": "update_respondent",
+    "description": "Memperbarui data responden",
+    "icon": "bi-pencil-square",
+    "created_at": "2024-06-16 12:32"
+  },
+  {
+    "id": 14,
+    "user": "Dr. Rahmawati",
+    "role": "peneliti",
+    "action": "train_model",
+    "description": "Melatih ulang model Random Forest",
+    "icon": "bi-diagram-3",
+    "created_at": "2024-06-16 11:30"
+  },
+  {
+    "id": 15,
+    "user": "Yuni Utami",
+    "role": "peneliti",
+    "action": "create_respondent",
+    "description": "Menambah data responden",
+    "icon": "bi-person-plus",
+    "created_at": "2024-06-15 15:50"
+  },
+  {
+    "id": 16,
+    "user": "Sinta Utami",
+    "role": "peneliti",
+    "action": "export_report",
+    "description": "Mengekspor laporan PDF",
+    "icon": "bi-filetype-pdf",
+    "created_at": "2024-06-15 12:59"
+  },
+  {
+    "id": 17,
+    "user": "Sinta Utami",
+    "role": "peneliti",
+    "action": "export_report",
+    "description": "Mengekspor laporan PDF",
+    "icon": "bi-filetype-pdf",
+    "created_at": "2024-06-15 10:04"
+  },
+  {
+    "id": 18,
+    "user": "Dr. Rahmawati",
+    "role": "peneliti",
+    "action": "update_respondent",
+    "description": "Memperbarui data responden",
+    "icon": "bi-pencil-square",
+    "created_at": "2024-06-14 17:30"
+  },
+  {
+    "id": 19,
+    "user": "Fajar Setiawan",
+    "role": "admin",
+    "action": "train_model",
+    "description": "Melatih ulang model Random Forest",
+    "icon": "bi-diagram-3",
+    "created_at": "2024-06-14 17:03"
+  },
+  {
+    "id": 20,
+    "user": "Dr. Rahmawati",
+    "role": "peneliti",
+    "action": "run_prediction",
+    "description": "Menjalankan prediksi baru",
+    "icon": "bi-magic",
+    "created_at": "2024-06-14 14:48"
+  },
+  {
+    "id": 21,
+    "user": "Sinta Susanto",
+    "role": "peneliti",
+    "action": "delete_respondent",
+    "description": "Menghapus data responden",
+    "icon": "bi-trash",
+    "created_at": "2024-06-13 17:53"
+  },
+  {
+    "id": 22,
+    "user": "Sinta Utami",
+    "role": "peneliti",
+    "action": "change_theme",
+    "description": "Mengganti tema tampilan",
+    "icon": "bi-palette",
+    "created_at": "2024-06-12 14:43"
+  },
+  {
+    "id": 23,
+    "user": "Fajar Setiawan",
+    "role": "admin",
+    "action": "run_prediction",
+    "description": "Menjalankan prediksi baru",
+    "icon": "bi-magic",
+    "created_at": "2024-06-12 13:35"
+  },
+  {
+    "id": 24,
+    "user": "Administrator",
+    "role": "admin",
+    "action": "train_model",
+    "description": "Melatih ulang model Random Forest",
+    "icon": "bi-diagram-3",
+    "created_at": "2024-06-12 09:11"
+  },
+  {
+    "id": 25,
+    "user": "Reza Wulandari",
+    "role": "peneliti",
+    "action": "update_respondent",
+    "description": "Memperbarui data responden",
+    "icon": "bi-pencil-square",
+    "created_at": "2024-06-11 14:35"
+  },
+  {
+    "id": 26,
+    "user": "Sinta Utami",
+    "role": "peneliti",
+    "action": "delete_respondent",
+    "description": "Menghapus data responden",
+    "icon": "bi-trash",
+    "created_at": "2024-06-11 11:45"
+  },
+  {
+    "id": 27,
+    "user": "Indah Santoso",
+    "role": "peneliti",
+    "action": "change_theme",
+    "description": "Mengganti tema tampilan",
+    "icon": "bi-palette",
+    "created_at": "2024-06-10 17:22"
+  },
+  {
+    "id": 28,
+    "user": "Sinta Susanto",
+    "role": "peneliti",
+    "action": "export_report",
+    "description": "Mengekspor laporan PDF",
+    "icon": "bi-filetype-pdf",
+    "created_at": "2024-06-10 16:31"
+  },
+  {
+    "id": 29,
+    "user": "Indah Santoso",
+    "role": "peneliti",
+    "action": "update_respondent",
+    "description": "Memperbarui data responden",
+    "icon": "bi-pencil-square",
+    "created_at": "2024-06-10 13:38"
+  },
+  {
+    "id": 30,
+    "user": "Deni Firmansyah",
+    "role": "peneliti",
+    "action": "change_theme",
+    "description": "Mengganti tema tampilan",
+    "icon": "bi-palette",
+    "created_at": "2024-06-10 08:11"
+  }
+]

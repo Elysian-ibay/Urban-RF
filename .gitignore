@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Env & secrets
+.env
+**/.env
+*.local
+
+# Build output
+dist/
+**/dist/
+
+# Database & model artefak lokal
+*.db
+*.sqlite3
+*.joblib
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
