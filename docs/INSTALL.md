@@ -7,8 +7,8 @@
 
 ## 1. Clone
 ```bash
-git clone <repo-url> Skripsi-UrbanRF
-cd Skripsi-UrbanRF
+git clone https://github.com/Elysian-ibay/Urban-RF.git
+cd Urban-RF
 ```
 
 ## 2. Frontend (React + Vite)

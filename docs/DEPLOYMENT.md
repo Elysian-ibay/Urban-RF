@@ -15,15 +15,13 @@ File pendukung deploy sudah disiapkan:
 ---
 
 ## PRASYARAT — Push ke GitHub
-Vercel & Railway deploy dari repo GitHub. Pastikan folder `Skripsi-UrbanRF` ada di satu repo GitHub.
+Vercel & Railway deploy dari repo GitHub. Pastikan seluruh folder proyek ada di satu repo GitHub.
 
 ```bash
-cd Skripsi-UrbanRF
-git init                     # jika belum jadi repo sendiri
+git init -b main             # jika belum jadi repo sendiri
 git add .
-git commit -m "UrbanRF: frontend + backend + database"
-git branch -M main
-git remote add origin https://github.com/<user>/skripsi-urbanrf.git
+git commit -m "UrbanRF: frontend + backend + database + docs"
+git remote add origin https://github.com/Elysian-ibay/Urban-RF.git
 git push -u origin main
 ```
 > Pastikan `.gitignore` mengecualikan `node_modules`, `.venv`, `.env`, `*.db` (sudah diset).
@@ -73,14 +71,14 @@ git push -u origin main
    VITE_API_URL=https://<url-railway>/api
    VITE_APP_MODE=production
    ```
-4. **Deploy**. Catat domain, mis. `https://skripsi-urbanrf.vercel.app`.
+4. **Deploy**. Catat domain, mis. `https://urban-rf.vercel.app`.
 
 ---
 
 ## 4️⃣ Hubungkan CORS (penting!)
 1. Kembali ke **Railway → Variables**, set:
    ```
-   CORS_ORIGINS=https://skripsi-urbanrf.vercel.app
+   CORS_ORIGINS=https://urban-rf.vercel.app
    ```
 2. Railway auto-redeploy. (Boleh beberapa domain, pisahkan koma.)
 

@@ -1,7 +1,7 @@
 # Ringkasan Proyek — UrbanRF
 
 ## 1. Gambaran Umum
-**UrbanRF** adalah aplikasi web skripsi untuk **mengklasifikasikan motif urbanisasi pemuda**
+**UrbanRF** adalah aplikasi web untuk **mengklasifikasikan motif urbanisasi pemuda**
 menggunakan algoritma **Random Forest**. Output klasifikasi terdiri dari 3 kelas:
 
 | Kelas | Label |
@@ -33,10 +33,10 @@ Frontend (React+Vite+Tailwind)  ──REST──▶  Backend (FastAPI + Scikit-L
 
 ## 3. Struktur Repositori
 ```
-Skripsi-UrbanRF/
+Urban-RF/
 ├── frontend/   SPA React (lihat frontend/README.md)
 ├── backend/    FastAPI (rencana)
-├── database/   SQL & ERD (rencana Batch 6)
+├── database/   SQL (schema/seed/dummy) & ERD
 ├── docs/       MASTER_PROMPT, SUMMARY, CHANGELOG
 └── image/      Referensi desain
 ```

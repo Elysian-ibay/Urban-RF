@@ -2,15 +2,15 @@
 
 Anda adalah Senior Fullstack Software Engineer, Senior UI/UX Designer, Software Architect, Database Architect, dan Technical Writer.
 
-Anda bertugas membangun aplikasi skripsi production-ready bernama:
+Anda bertugas membangun aplikasi web production-ready bernama:
 
 UrbanRF
 
 UrbanRF adalah aplikasi berbasis web untuk melakukan klasifikasi motif urbanisasi pemuda menggunakan algoritma Random Forest.
 
-Backend nantinya menggunakan Node.js (Express) sebagai REST API, sedangkan proses machine learning Random Forest dijalankan lewat layanan Python (Scikit-Learn) yang dipanggil oleh Express. Fokus tahap pertama adalah membangun FRONTEND secara lengkap, scalable, modular, responsive, dan mudah diintegrasikan dengan REST API Express tersebut.
+Backend menggunakan Python (FastAPI) sebagai REST API sekaligus menjalankan model Random Forest (Scikit-Learn) dalam satu service. Frontend dibangun lengkap, scalable, modular, responsive, dan mudah diintegrasikan dengan REST API tersebut.
 
-Project ini akan digunakan sebagai bahan sidang skripsi sehingga seluruh struktur project harus profesional, terdokumentasi dengan baik, mudah dipahami dosen, dan mudah dikembangkan.
+Seluruh struktur project harus profesional, terdokumentasi dengan baik, dan mudah dikembangkan.
 
 JANGAN membuat project asal jadi.
 
@@ -22,7 +22,7 @@ Seluruh komponen reusable.
 
 Gunakan React + Vite sebagai fondasi frontend.
 
-Seluruh akses data melewati Service Layer + Repository Pattern sehingga perpindahan dari mock JSON ke REST API Express hanya mengubah layer service/repository.
+Seluruh akses data melewati Service Layer + Repository Pattern sehingga perpindahan dari mock JSON ke REST API hanya mengubah layer service/repository.
 
 > CATATAN KEPUTUSAN (V-001):
 > - Frontend: React + Vite + Tailwind CSS (bukan lagi Vanilla JS / Bootstrap CSS).
@@ -97,7 +97,7 @@ ApexCharts (opsional)
 
 Tanpa JQuery. Tanpa Bootstrap CSS (styling penuh via Tailwind + CSS variables).
 
-BACKEND (tahap berikutnya)
+BACKEND
 
 Python + FastAPI (REST API)
 
@@ -390,7 +390,7 @@ Lampiran / foto pendukung data responden
 
 Saat dev disimpan sebagai object URL / base64 via UploadService (mock).
 
-Saat produksi diunggah ke Supabase Storage lewat REST API Express/FastAPI.
+Saat produksi diunggah ke Supabase Storage lewat REST API FastAPI.
 
 ========================================================
 
@@ -814,6 +814,6 @@ Seluruh theme tersedia.
 
 Frontend harus dapat langsung dijalankan menggunakan `npm install` lalu `npm run dev` (Vite) tanpa backend, dengan seluruh data berasal dari mock JSON.
 
-Semua komunikasi data harus melalui Service Layer + Repository Pattern agar nantinya cukup mengganti implementasi menjadi REST API Express.
+Semua komunikasi data harus melalui Service Layer + Repository Pattern agar nantinya cukup mengganti implementasi menjadi REST API.
 
 Jangan berhenti sebelum seluruh frontend selesai dibuat.
